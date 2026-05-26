@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Analytics</title>
+
+  <link rel="stylesheet" href="client.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+
+  <div class="logo">
+    <a href="client.html">
+      <img src="Stackly-logo-Blue.webp" alt="stackly">
+    </a>
+  </div>
+
+  <ul class="menu">
+
+    <li><a href="client.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+    <li><a href="campaings.html"><i class="fa-solid fa-bullhorn"></i> Campaigns</a></li>
+    <li><a href="clientanalytics.html"><i class="fa-solid fa-chart-line"></i> Analytics</a></li>
+    <li><a href="reports.html"><i class="fa-solid fa-file"></i> Reports</a></li>
+    <li><a href="clientmessage.html"><i class="fa-solid fa-message"></i> Messages</a></li>
+    <li class="logout"><a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+
+  </ul>
+
+</aside>
+
+<!-- MAIN AREA -->
+<div class="main">
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+
+    <div class="title">Analytics Overview</div>
+
+    <div class="user-box">
+      <i class="fa-solid fa-user"></i>
+      <span id="clientEmail">Loading...</span>
+    </div>
+
+  </header>
+
+  <!-- CONTENT -->
+  <main class="container">
+
+    <h2>Analytics Intelligence 📊</h2>
+    <p>Live performance breakdown of your digital marketing system</p>
+
+    <!-- KPI STRIP -->
+    <section class="kpi-strip">
+
+      <div class="kpi-box">
+        <h3>12.4K</h3>
+        <p>Total Visitors</p>
+      </div>
+
+      <div class="kpi-box">
+        <h3>3.8%</h3>
+        <p>Conversion Rate</p>
+      </div>
+
+      <div class="kpi-box">
+        <h3>₹85K</h3>
+        <p>Ad ROI</p>
+      </div>
+
+      <div class="kpi-box">
+        <h3>68%</h3>
+        <p>Engagement</p>
+      </div>
+
+    </section>
+
+    <!-- PERFORMANCE BARS -->
+    <section class="performance">
+
+      <h3>Performance Breakdown</h3>
+
+      <div class="bar-item">
+        <span>SEO Optimization</span>
+        <div class="bar"><div class="fill seo"></div></div>
+      </div>
+
+      <div class="bar-item">
+        <span>Google Ads</span>
+        <div class="bar"><div class="fill ads"></div></div>
+      </div>
+
+      <div class="bar-item">
+        <span>Social Media Reach</span>
+        <div class="bar"><div class="fill social"></div></div>
+      </div>
+
+      <div class="bar-item">
+        <span>Lead Conversion</span>
+        <div class="bar"><div class="fill lead"></div></div>
+      </div>
+
+    </section>
+
+    <!-- INSIGHT PANEL -->
+    <section class="insight-panel">
+
+      <div class="insight-card">
+        <i class="fa-solid fa-arrow-trend-up"></i>
+        <h4>Growth Trend</h4>
+        <p>Your traffic is increasing steadily week by week.</p>
+      </div>
+
+      <div class="insight-card">
+        <i class="fa-solid fa-bullseye"></i>
+        <h4>Best Campaign</h4>
+        <p>Instagram ads are performing better than others.</p>
+      </div>
+
+      <div class="insight-card">
+        <i class="fa-solid fa-lightbulb"></i>
+        <h4>Recommendation</h4>
+        <p>Increase SEO budget for higher organic reach.</p>
+      </div>
+
+    </section>
+
+  </main>
+
+</div>
+<script src="client.js"></script>
+
+</body>
+</html>

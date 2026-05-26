@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+
+  <link rel="stylesheet" href="admin.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <!-- LOGO -->
+    <div class="sidebar-logo">
+      <a href="admin.html">
+      <img src="Stackly-logo-Blue.webp" alt="Logo"></a>
+    </div>
+
+    <!-- MENU -->
+    <ul class="menu">
+      <li><a href="admin.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+      <li><a href="user.html"><i class="fa-solid fa-users"></i> Users</a></li>
+      <li><a href="analytics.html"><i class="fa-solid fa-chart-line"></i> Analytics</a></li>
+      <li><a href="message.html"><i class="fa-solid fa-message"></i> Messages</a></li>
+      <li class="logout"><a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+    </ul>
+
+  </aside>
+
+  <!-- MAIN AREA -->
+  <div class="main">
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+
+      <div class="page-title">Admin Panel</div>
+
+      <div class="user-info">
+        <i class="fa-solid fa-user"></i>
+        <span id="userEmail">Loading...</span>
+      </div>
+
+    </header>
+
+    <!-- DASHBOARD CONTENT -->
+    <main class="container">
+
+      <h2>Welcome Admin 👋</h2>
+      <p>Manage your website, users, and analytics from here.</p>
+
+
+<!-- QUICK STATS -->
+<section class="stats">
+
+  <div class="stat-card">
+    <h3>1,250</h3>
+    <p>Total Users</p>
+  </div>
+
+  <div class="stat-card">
+    <h3>320</h3>
+    <p>Active Clients</p>
+  </div>
+
+  <div class="stat-card">
+    <h3>85%</h3>
+    <p>Growth Rate</p>
+  </div>
+
+  <div class="stat-card">
+    <h3>48</h3>
+    <p>New Messages</p>
+  </div>
+
+</section>
+
+<!-- RECENT ACTIVITY -->
+<section class="activity">
+
+  <h3>Recent Activity</h3>
+
+  <ul>
+    <li>📩 New user registered - john@example.com</li>
+    <li>💰 New payment received from client</li>
+    <li>📊 SEO report generated successfully</li>
+    <li>🛠 Website updated to version 2.1</li>
+  </ul>
+
+</section>
+
+<!-- QUICK ACTIONS -->
+<section class="actions">
+
+  <h3>Quick Actions</h3>
+
+  <div class="action-grid">
+
+    <a href="user.html"><button><i class="fa-solid fa-user-plus"></i> Add User</button></a>
+
+    <a href="#"><button><i class="fa-solid fa-chart-line"></i> View Reports</button></a>
+
+    <a href="#"><button><i class="fa-solid fa-envelope"></i> Send Message</button></a>
+
+    <a href="#"><button><i class="fa-solid fa-gear"></i> Settings</button></a>
+
+  </div>
+
+</section>
+
+<!-- DASHBOARD CARDS -->
+<section class="cards">
+
+  <div class="card">
+    <h3>Website Traffic</h3>
+    <p>Real-time visitors analytics overview</p>
+  </div>
+
+  <div class="card">
+    <h3>Revenue</h3>
+    <p>Monthly income performance tracking</p>
+  </div>
+
+  <div class="card">
+    <h3>SEO Score</h3>
+    <p>Website optimization status</p>
+  </div>
+
+</section>
+
+      
+
+    </main>
+
+  </div>
+
+<script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,344 @@
+/* =========================
+   RESET + GLOBAL
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  transition: all 0.3s ease;
+}
+
+body {
+  background: #0b0b0b;
+  color: #fff;
+  overflow-x: hidden;
+  font-size: 17px;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* =========================
+   LEFT SECTION
+========================= */
+.left {
+  flex: 1;
+  background: linear-gradient(135deg, #000, #111);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 50px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* glowing background animation */
+.left::before,
+.left::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: #ff5a1f;
+  filter: blur(120px);
+  opacity: 0.25;
+  animation: float 6s infinite alternate ease-in-out;
+}
+
+.left::before {
+  top: 10%;
+  left: 10%;
+}
+
+.left::after {
+  bottom: 10%;
+  right: 10%;
+}
+
+@keyframes float {
+  from { transform: translateY(0px); }
+  to { transform: translateY(-50px); }
+}
+
+/* LOGO */
+.logo {
+  width: 140px;
+  margin-bottom: 20px;
+  filter:
+  brightness(0)
+  saturate(100%)
+  invert(48%)
+  sepia(98%)
+  saturate(2000%)
+  hue-rotate(-5deg);
+
+  transition:0.5s ease;
+  animation: zoomIn 1s ease;
+}
+
+.logo:hover{
+  transform:scale(1.08);
+
+  /* KEEP SAME ORANGE COLOR + GLOW */
+  filter:
+  brightness(0)
+  saturate(100%)
+  invert(48%)
+  sepia(98%)
+  saturate(2000%)
+  hue-rotate(-5deg)
+  drop-shadow(0 0 12px #ff5a1f);
+}
+
+
+
+@keyframes zoomIn {
+  from { transform: scale(0.5); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* TEXT */
+.left h1 {
+  font-size: 46px;
+  color: #ff5a1f;
+  margin-bottom: 10px;
+}
+
+.left p {
+  font-size: 16px;
+  opacity: 0.85;
+  margin: 6px 0;
+}
+
+.desc {
+  max-width: 320px;
+  font-size: 15px;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+/* HOME BUTTON */
+.home-btn {
+  margin-top: 20px;
+  padding: 12px 22px;
+  border: 1px solid #ff5a1f;
+  color: #ff5a1f;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.home-btn:hover {
+  background: #ff5a1f;
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* =========================
+   RIGHT SECTION
+========================= */
+.right {
+  flex: 1;
+  background: #0f0f0f;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px;
+}
+
+/* =========================
+   TABS
+========================= */
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  background: #1a1a1a;
+  color: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.tabs button.active {
+  background: #ff5a1f;
+  color: #000;
+}
+
+.tabs button:hover {
+  transform: translateY(-2px);
+}
+
+/* =========================
+   FORMS
+========================= */
+.form {
+  display: none;
+  animation: fadeUp 0.5s ease;
+}
+
+.form.active {
+  display: block;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TITLE */
+.right h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #ff5a1f;
+}
+
+/* =========================
+   INPUT BOX
+========================= */
+.input-box {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.input-box input,
+.input-box select {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #222;
+  background: #151515;
+  color: #fff;
+  outline: none;
+}
+
+.input-box input:focus,
+.input-box select:focus {
+  border-color: #ff5a1f;
+  box-shadow: 0 0 12px rgba(255, 90, 31, 0.4);
+}
+
+/* eye icon */
+.toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #ff5a1f;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.btn {
+  width: 100%;
+  padding: 14px;
+  font-size: 17px;
+  background: #ff5a1f;
+  border: none;
+  border-radius: 10px;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(255, 90, 31, 0.3);
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(255, 90, 31, 0.6);
+}
+
+/* =========================
+   OPTIONS
+========================= */
+.options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.options a {
+  color: #ff5a1f;
+  text-decoration: none;
+}
+
+/* =========================
+   SWITCH TEXT
+========================= */
+.switch-text {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 15px;
+}
+
+.switch-text span {
+  color: #ff5a1f;
+  cursor: pointer;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .left {
+    padding: 40px;
+    min-height: 40vh;
+  }
+
+  .right {
+    padding: 30px;
+  }
+
+  .tabs button {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 500px) {
+  body {
+    font-size: 15px;
+  }
+
+  .left h1 {
+    font-size: 34px;
+  }
+
+  .right h2 {
+    font-size: 26px;
+  }
+
+  .btn {
+    font-size: 16px;
+  }
+}

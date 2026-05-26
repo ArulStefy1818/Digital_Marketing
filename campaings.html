@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campaigns - Client Dashboard</title>
+
+  <link rel="stylesheet" href="client.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+
+  <div class="logo">
+    <a href="client.html">
+      <img src="Stackly-logo-Blue.webp" alt="stackly">
+    </a>
+  </div>
+
+  <ul class="menu">
+
+    <li><a href="client.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+    <li><a href="campaigns.html"><i class="fa-solid fa-bullhorn"></i> Campaigns</a></li>
+    <li><a href="clientanalytics.html"><i class="fa-solid fa-chart-line"></i> Analytics</a></li>
+    <li><a href="reports.html"><i class="fa-solid fa-file"></i> Reports</a></li>
+    <li><a href="clientmessage.html"><i class="fa-solid fa-message"></i> Messages</a></li>
+    <li class="logout"><a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+
+  </ul>
+
+</aside>
+
+<!-- MAIN AREA -->
+<div class="main">
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+
+    <div class="title">Campaigns</div>
+
+    <div class="user-box">
+      <i class="fa-solid fa-user"></i>
+      <span id="clientEmail">Loading...</span>
+    </div>
+
+  </header>
+
+  <!-- CONTENT -->
+  <main class="container">
+
+    <h2>Active Campaigns 🚀</h2>
+    <p>Manage your marketing campaigns and performance</p>
+
+    <!-- CAMPAIGN GRID -->
+    <section class="cards">
+
+      <div class="card">
+        <i class="fa-solid fa-bullhorn"></i>
+        <h3>Google Ads</h3>
+        <p>Status: Active</p>
+        <p>CTR: 4.2%</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-brands fa-meta"></i>
+        <h3>Meta Ads</h3>
+        <p>Status: Active</p>
+        <p>CTR: 3.8%</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-envelope-open-text"></i>
+        <h3>Email Marketing</h3>
+        <p>Status: Running</p>
+        <p>Open Rate: 42%</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-magnifying-glass-chart"></i>
+        <h3>SEO Campaign</h3>
+        <p>Status: Improving</p>
+        <p>Ranking: +12%</p>
+      </div>
+
+    </section>
+
+    <!-- PERFORMANCE -->
+    <section class="report">
+
+      <h3>Campaign Performance 📊</h3>
+
+      <ul>
+        <li>🔥 Google Ads ROI increased by 35%</li>
+        <li>📈 Meta Ads leads improved daily</li>
+        <li>🎯 SEO traffic growing steadily</li>
+        <li>💬 Email CTR boosted by automation</li>
+      </ul>
+
+    </section>
+
+  </main>
+
+</div>
+
+<script src="client.js"></script>
+</body>
+</html>

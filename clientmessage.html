@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Messages - Stackly Admin</title>
+
+  <link rel="stylesheet" href="client.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+
+  <div class="logo">
+    <a href="admin.html">
+      <img src="Stackly-logo-Blue.webp" alt="Logo">
+    </a>
+  </div>
+
+  <ul class="menu">
+    <li><a href="admin.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+    <li><a href="user.html"><i class="fa-solid fa-users"></i> Users</a></li>
+    <li><a href="clientanalytics.html"><i class="fa-solid fa-chart-line"></i> Analytics</a></li>
+    <li><a href="reports.html"><i class="fa-solid fa-file"></i> Reports</a></li>
+    <li><a href="clientmessage.html"><i class="fa-solid fa-message"></i> Messages</a></li>
+    <li class="logout"><a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+  </ul>
+
+</aside>
+
+<!-- MAIN -->
+<div class="main">
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <h2>Messages Inbox 💬</h2>
+
+    <div class="user-box">
+      <i class="fa-solid fa-user"></i>
+      <span id="clientEmail">Loading...</span>
+    </div>
+  </header>
+
+  <!-- MESSAGE SECTION -->
+  <main class="container">
+
+    <div class="message-wrapper">
+
+      <!-- LEFT CHAT LIST -->
+      <div class="chat-list">
+
+        <div class="chat-user active">
+          <img src="https://i.pravatar.cc/50?img=1">
+          <div>
+            <h4>John Doe</h4>
+            <p>Need help with SEO campaign...</p>
+          </div>
+        </div>
+
+        <div class="chat-user">
+          <img src="https://i.pravatar.cc/50?img=2">
+          <div>
+            <h4>Sarah Smith</h4>
+            <p>Website update request</p>
+          </div>
+        </div>
+
+        <div class="chat-user">
+          <img src="https://i.pravatar.cc/50?img=3">
+          <div>
+            <h4>Marketing Team</h4>
+            <p>Monthly report is ready</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT CHAT BOX -->
+      <div class="chat-box">
+
+        <div class="chat-header">
+          <h3>John Doe</h3>
+          <span class="status">Online</span>
+        </div>
+
+        <div class="chat-body">
+
+          <div class="msg received">
+            Hello! I need help with SEO ranking.
+          </div>
+
+          <div class="msg sent">
+            Sure 👍 I will analyze your website performance.
+          </div>
+
+          <div class="msg received">
+            Please also check my Google Ads.
+          </div>
+
+        </div>
+
+        <!-- INPUT -->
+        <div class="chat-input">
+          <input type="text" placeholder="Type a message...">
+          <button>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+</div>
+
+<script src="client.js"></script>
+</body>
+</html>

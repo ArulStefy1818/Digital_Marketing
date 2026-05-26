@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Dashboard</title>
+
+  <link rel="stylesheet" href="client.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+
+  <div class="logo">
+    <a href="client.html">
+        <img src="Stackly-logo-Blue.webp" alt="stackly">
+    </a>
+     
+  </div>
+
+  <ul class="menu">
+
+    <li><a href="client.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+    <li><a href="campaings.html"><i class="fa-solid fa-bullhorn"></i> Campaigns</a></li>
+    <li><a href="clientanalytics.html"><i class="fa-solid fa-chart-line"></i> Analytics</a></li>
+    <li><a href="reports.html"><i class="fa-solid fa-file"></i> Reports</a></li>
+    <li><a href="clientmessage.html"><i class="fa-solid fa-message"></i> Messages</a></li>
+    <li class="logout"><a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+
+  </ul>
+
+</aside>
+
+<!-- MAIN AREA -->
+<div class="main">
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+
+    <div class="title">Client Dashboard</div>
+
+    <div class="user-box">
+      <i class="fa-solid fa-user"></i>
+      <span id="clientEmail">Loading...</span>
+    </div>
+
+  </header>
+
+  <!-- CONTENT -->
+  <main class="container">
+
+    <h2>Welcome Back 👋</h2>
+    <p>Track your marketing performance and campaigns</p>
+
+    <!-- STATS -->
+    <section class="cards">
+
+      <div class="card">
+        <i class="fa-solid fa-bullhorn"></i>
+        <h3>Campaigns</h3>
+        <p>5 Active Campaigns</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-chart-line"></i>
+        <h3>Growth</h3>
+        <p>+68% Performance</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-user-group"></i>
+        <h3>Leads</h3>
+        <p>1,240 Leads</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-rupee-sign"></i>
+        <h3>Revenue</h3>
+        <p>₹85,000 This Month</p>
+      </div>
+
+    </section>
+
+    <!-- REPORT -->
+    <section class="report">
+
+      <h3>Monthly Report</h3>
+
+      <ul>
+        <li>📈 Website traffic increased by 45%</li>
+        <li>🎯 Ads CTR improved by 32%</li>
+        <li>💬 Engagement rate boosted</li>
+        <li>🚀 SEO ranking improved</li>
+      </ul>
+
+    </section>
+
+  </main>
+
+</div>
+
+<script src="client.js"></script>
+</body>
+</html>

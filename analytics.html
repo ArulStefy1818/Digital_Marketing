@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+
+  <link rel="stylesheet" href="admin.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <!-- LOGO -->
+    <div class="sidebar-logo">
+      <a href="admin.html">
+      <img src="Stackly-logo-Blue.webp" alt="Logo"></a>
+    </div>
+
+   <!-- MENU -->
+    <ul class="menu">
+      <li><a href="admin.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+      <li><a href="user.html"><i class="fa-solid fa-users"></i> Users</a></li>
+      <li><a href="analytics.html"><i class="fa-solid fa-chart-line"></i> Analytics</a></li>
+      <li><a href="message.html"><i class="fa-solid fa-message"></i> Messages</a></li>
+      <li><a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a></li>
+      <li class="logout"><a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+    </ul>
+
+  </aside>
+
+  <!-- MAIN AREA -->
+  <div class="main">
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+
+      <div class="page-title">Admin Panel</div>
+
+      <div class="user-info">
+        <i class="fa-solid fa-user"></i>
+        <span id="userEmail">Loading...</span>
+      </div>
+
+    </header>
+
+    <section class="analytics">
+
+  <h3>Analytics Overview</h3>
+  <p>Real-time performance insights of your platform</p>
+
+  <div class="analytics-grid">
+
+    <div class="analytics-card">
+      <h4>Website Traffic</h4>
+      <div class="bar"><span style="width: 75%"></span></div>
+      <p>75% Increase</p>
+    </div>
+
+    <div class="analytics-card">
+      <h4>User Engagement</h4>
+      <div class="bar"><span style="width: 60%"></span></div>
+      <p>60% Active Users</p>
+    </div>
+
+    <div class="analytics-card">
+      <h4>Conversions</h4>
+      <div class="bar"><span style="width: 45%"></span></div>
+      <p>45% Sales Rate</p>
+    </div>
+
+    <div class="analytics-card">
+      <h4>Bounce Rate</h4>
+      <div class="bar"><span style="width: 30%"></span></div>
+      <p>30% Low Bounce</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- DIGITAL MARKETING INSIGHTS -->
+<section class="insights dm">
+
+  <h3>Digital Marketing Insights</h3>
+  <p>SEO, Ads, Traffic & Conversion performance overview</p>
+
+  <div class="insights-grid">
+
+    <div class="insight-card seo">
+      <i class="fa-solid fa-magnifying-glass-chart"></i>
+      <h4>SEO Performance</h4>
+      <p>Your keywords ranking improved across Google search results.</p>
+    </div>
+
+    <div class="insight-card ads">
+      <i class="fa-solid fa-bullhorn"></i>
+      <h4>Ad Campaigns</h4>
+      <p>Google & Meta ads are generating consistent CTR growth.</p>
+    </div>
+
+    <div class="insight-card leads">
+      <i class="fa-solid fa-user-plus"></i>
+      <h4>Lead Generation</h4>
+      <p>New qualified leads increased from landing pages.</p>
+    </div>
+
+    <div class="insight-card conversion">
+      <i class="fa-solid fa-chart-line"></i>
+      <h4>Conversion Rate</h4>
+      <p>Landing page optimization improved conversion rate.</p>
+    </div>
+
+  </div>
+
+</section>
+
+  </div>
+<script src="admin.js"></script>
+</body>
+</html>

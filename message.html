@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Messages - Admin Panel</title>
+
+  <link rel="stylesheet" href="admin.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="sidebar-logo">
+      <a href="admin.html">
+        <img src="Stackly-logo-Blue.webp" alt="Logo">
+      </a>
+    </div>
+
+    <ul class="menu">
+      <li><a href="admin.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+      <li><a href="user.html"><i class="fa-solid fa-users"></i> Users</a></li>
+      <li><a href="analytics.html"><i class="fa-solid fa-chart-line"></i> Analytics</a></li>
+      <li><a href="message.html"><i class="fa-solid fa-message"></i> Messages</a></li>
+      <li><a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a></li>
+      <li class="logout"><a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+    </ul>
+
+  </aside>
+
+  <!-- MAIN AREA -->
+  <div class="main">
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+      <div class="page-title">Messages</div>
+
+      <div class="user-info">
+        <i class="fa-solid fa-user"></i>
+        <span>Admin</span>
+      </div>
+    </header>
+
+    <!-- MESSAGE SECTION -->
+    <main class="container">
+
+      <h2>Inbox 💬</h2>
+      <p>Manage customer inquiries and client communication</p>
+
+      <div class="message-layout">
+
+        <!-- LEFT: MESSAGE LIST -->
+        <div class="message-list">
+
+          <div class="message active">
+            <h4>John Doe</h4>
+            <p>Hi, I need help with SEO campaign...</p>
+            <span>2 min ago</span>
+          </div>
+
+          <div class="message">
+            <h4>Sarah Smith</h4>
+            <p>Can you update my website design?</p>
+            <span>10 min ago</span>
+          </div>
+
+          <div class="message">
+            <h4>Marketing Client</h4>
+            <p>Monthly report looks great 👍</p>
+            <span>1 hr ago</span>
+          </div>
+
+          <div class="message">
+            <h4>David Miller</h4>
+            <p>When will ads campaign start?</p>
+            <span>2 hrs ago</span>
+          </div>
+
+        </div>
+
+        <!-- RIGHT: CHAT VIEW -->
+        <div class="chat-box">
+
+          <div class="chat-header">
+            <h3>John Doe</h3>
+            <span>Online</span>
+          </div>
+
+          <div class="chat-body">
+
+            <div class="msg received">
+              Hello, I need help with SEO campaign.
+            </div>
+
+            <div class="msg sent">
+              Sure! I will check your SEO report and optimize it.
+            </div>
+
+            <div class="msg received">
+              Great, thank you 👍
+            </div>
+
+          </div>
+
+          <!-- REPLY BOX -->
+          <div class="chat-container">
+
+  <div class="chat-box" id="chatBox">
+    
+    <!-- Messages will appear here -->
+
+    <div class="msg bot">
+      Hello Admin 👋 How can I help you?
+    </div>
+
+  </div>
+
+  <div class="chat-input">
+    <input type="text" id="messageInput" placeholder="Type a message...">
+    <button onclick="sendMessage()">
+      <i class="fa-solid fa-paper-plane"></i>
+    </button>
+  </div>
+
+</div>
+
+        </div>
+
+      </div>
+
+    </main>
+
+  </div>
+  <script src="admin.js"></script>
+
+</body>
+</html>
